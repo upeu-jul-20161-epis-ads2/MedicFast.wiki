@@ -9,18 +9,18 @@
 ## Modulo 2:Admisión
 
 3. -    Registro pacientes
-4.-     Registro de Historias
+4. -      Registro de Historias
 
 ## Modulo 3: Triaje
 
-5.-     Registro de consulta 
-6.-     Registro de citas
+5. -     Registro de consulta 
+6. -       Registro de citas
 
 ## Modulo 4: Almacén
 
-7. -    Registro pedidos
-8.-     Registro de productos
-9. -    Reportes
+7. -     Registro pedidos
+8. -      Registro de productos
+9. -     Reportes
    * resultados médicos (pacientes)
    * consultas
    * pacientes(historias clínicas)
