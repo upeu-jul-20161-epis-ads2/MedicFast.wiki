@@ -3,7 +3,7 @@
 1. -    Registro de Usuarios
 2. -    Registro pacientes
 3. -    Triaje: 
-* Registro de Historias
+   * Registro de Historias
 * Registro de consulta 
 * Registro de citas
 4. -    Almacen:
