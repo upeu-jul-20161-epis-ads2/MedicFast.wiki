@@ -1,15 +1,15 @@
 # REQUERIMIENTOS
 ================================================================================
--    Registro de Usuarios
--    Registro pacientes
--    Triaje: 
+1. -    Registro de Usuarios
+2. -    Registro pacientes
+3. -    Triaje: 
 * Registro de Historias
 * Registro de consulta 
 * Registro de citas
--    Almacen:
+4. -    Almacen:
 * Registro pedidos
 * Registro de productos
--    Reportes
+5. -    Reportes
 * resultados médicos (pacientes)
 * consultas
 * pacientes(historias clinicas)
