@@ -1,5 +1,5 @@
-# REQUERIMIENTOS
-================================================================================
+## # REQUERIMIENTOS
+
 1. -    Registro de Usuarios
 2. -    Registro pacientes
 3. -    Triaje: 
@@ -14,8 +14,8 @@
    * consultas
    * pacientes(historias clinicas)
 
-# ARQUITECTURA
-================================================================================
+## # ARQUITECTURA
+
 * MVC
 * Backend Python - DjangoRest
 * FrontEnd Angular Material
