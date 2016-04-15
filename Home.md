@@ -33,7 +33,7 @@
 
 # HITOS
 
-* Recolección de requisitos__________________________________________________01/04/2016
+* Recolección de requisitos--------------------------------------------------01/04/2016
 * Plan de pruebas(pruebas de aceptación)_____________________________________08/04/2016
 * Diseño de la arquitectura__________________________________________________08/04/2016
 * Desarrollo o obtención del framework en base a la arquitectura(demo)_______15/04/2016
