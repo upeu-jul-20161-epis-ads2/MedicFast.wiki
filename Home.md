@@ -34,12 +34,12 @@
 # HITOS
 
 * Recolección de requisitos--------------------------------------------------01/04/2016
-* Plan de pruebas(pruebas de aceptación)_____________________________________08/04/2016
-* Diseño de la arquitectura__________________________________________________08/04/2016
-* Desarrollo o obtención del framework en base a la arquitectura(demo)_______15/04/2016
-* Configuración de los servidores(Infraestructura tecnológica de desarrollo)_22/04/2016		
-* Validación de los prototipos_______________________________________________23/04/2016
-* Reuniones con el cliente___________________________________________________18/04/2016
+* Plan de pruebas(pruebas de aceptación)-------------------------------------08/04/2016
+* Diseño de la arquitectura--------------------------------------------------08/04/2016
+* Desarrollo o obtención del framework en base a la arquitectura(demo)-------15/04/2016
+* Configuración de los servidores(Infraestructura tecnológica de desarrollo)-22/04/2016		
+* Validación de los prototipos-----------------------------------------------23/04/2016
+* Reuniones con el cliente---------------------------------------------------18/04/2016
 * Diseño e implementación de la base de datos - completa_____________________30/04/2016
 * Diseño de la aplicación (Un requisito por persona)_________________________29/05/2016
 * Desarrollo de un requisito por persona(integrado a un repositorio)_________29/05/2016
