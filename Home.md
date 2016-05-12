@@ -3,26 +3,28 @@
 ## Modulo 1: Cuentas y Administración de Usuarios
 
 1. -    Registro de Usuarios
-   * Validación por Oauth
+   * Validaciónes y permisos
 2. -    Mantenimiento de Usuarios
 
 ## Modulo 2:Admisión
 
 3. -    Registro pacientes
-4. -      Registro de Historias
+4. -    Registro de Historias
+5. -    Registro de funciones_vitales 
+6. -    Registro de pruebas_laboratorio
+7. -    Registro de Diagnósticos (CIE10)
 
-## Modulo 3: Triaje
+## Modulo 3: Atención
 
-5. -     Registro de consulta 
-6. -       Registro de citas
-
+8. -     Registro de consultas y atención
+9. -     Registro de atenciones por emergencias
+10. -     Registro de Tratamientos
 ## Modulo 4: Almacén
 
-7. -     Registro pedidos
-8. -      Registro de productos
-9. -     Reportes
-   * resultados médicos (pacientes)
-   * consultas
+11. -     Registro de farmacéuticos e insumos
+12. -    Reportes
+   * Diagnósticos (pacientes)
+   * consultas y atenciones
    * pacientes(historias clínicas)
 
 # ARQUITECTURA
