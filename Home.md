@@ -19,6 +19,7 @@
 8. -     Registro de consultas y atención
 9. -     Registro de atenciones por emergencias
 10. -     Registro de Tratamientos
+
 ## Modulo 4: Almacén
 
 11. -     Registro de farmacéuticos e insumos
