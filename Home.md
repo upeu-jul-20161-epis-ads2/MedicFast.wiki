@@ -23,11 +23,10 @@
 
 ## Modulo 3: Atención
 
-12.-    Registro de Antecedentes
-13. -   Registro de Atención Médica
-14. -   Registro de Atenciones por emergencias
-15.-    Registro de Tratamientos(detalle receta)
-
+12.-      Registro de Antecedentes
+13. -     Registro de Atención Médica
+14. -     Registro de Atenciones por emergencias
+15.-      Registro de Tratamientos(detalle receta)
 
 ## Modulo 4: Almacén
 
