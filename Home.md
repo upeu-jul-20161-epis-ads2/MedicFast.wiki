@@ -18,14 +18,14 @@
 7. -    Registro pacientes
 8. -    Registro de Historias
 9. -    Registro de Funciones_vitales 
-10. -   Registro de pruebas_laboratorio
-11. -   Registro de Diagnósticos (CIE10)
+10.-   Registro de pruebas_laboratorio
+11.-   Registro de Diagnósticos (CIE10)
 
 ## Modulo 3: Atención
 
 12.-      Registro de Antecedentes
-13. -     Registro de Atención Médica
-14. -     Registro de Atenciones por emergencias
+13.-     Registro de Atención Médica
+14.-     Registro de Atenciones por emergencias
 15.-      Registro de Tratamientos(detalle receta)
 
 ## Modulo 4: Almacén
