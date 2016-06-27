@@ -16,50 +16,52 @@
 
 ## Modulo 3: Atención
 
-8. -     Registro de consultas y atención
-9. -     Registro de atenciones por emergencias
-10. -     Registro de Tratamientos
+8.-     Registro de Antecedentes
+9. -    Registro de Atención Médica
+10. -   Registro de Atenciones por emergencias
+11.-    Registro de Tratamientos
+
 
 ## Modulo 4: Almacén
 
-11. -     Registro de farmacéuticos e insumos
-12. -    Reportes
+12. -    Registro de Productos(farmacéuticos e insumos)
+13. -    Reportes
    * Diagnósticos (pacientes)
-   * consultas y atenciones
+   * Atenciones
    * pacientes(historias clínicas)
 
 # ARQUITECTURA
 
 * MVC
-* Backend Python - DjangoRest
-* FrontEnd Angular Material
+* Backend Python - Django
+* FrontEnd Backengo - Django
 
 # HITOS
 
-* Recolección de requisitos--------------------------------------------------01/04/2016
+* Recolección de requisitos--------------------------------------------------05/04/2016
 
-* Plan de pruebas(pruebas de aceptación)-------------------------------------08/04/2016
+* Diseño de la arquitectura--------------------------------------------------12/04/2016
 
-* Diseño de la arquitectura--------------------------------------------------08/04/2016
+* Desarrollo o obtención del framework en base a la arquitectura-------------19/04/2016
 
-* Desarrollo o obtención del framework en base a la arquitectura(demo)-------15/04/2016
-
-* Configuración de los servidores(Infraestructura tecnológica de desarrollo)-22/04/2016	
+* Configuración de los servidores(Infraestructura tecnológica de desarrollo)-26/04/2016	
 	
-* Validación de los prototipos-----------------------------------------------23/04/2016
+* Validación de los prototipos-----------------------------------------------03/05/2016
 
-* Reuniones con el cliente---------------------------------------------------18/04/2016
+* Plan de pruebas(pruebas de aceptación)-------------------------------------03/05/2016
 
-* Diseño e implementación de la base de datos - completa---------------------30/04/2016
+* Reuniones con el cliente---------------------------------------------------09/05/2016
 
-* Diseño de la aplicación (Un requisito por persona)-------------------------29/05/2016
+* Diseño e implementación de la base de datos - completa---------------------16/05/2016
 
-* Desarrollo de un requisito por persona(integrado a un repositorio)---------29/05/2016
+* Diseño de la aplicación (Un requisito por persona)-------------------------17/05/2016
 
-* Configuración de los servidores(infraestructura tecnológica de producción)-15/05/2016
+* Desarrollo de un requisito por persona(integrado a un repositorio)---------31/05/2016
 
-* Instalación de la aplicación-----------------------------------------------02/06/2016
+* Elaboración de los manuales------------------------------------------------13/06/2016
 
-* Elaboración de los manuales------------------------------------------------01/06/2016
+* Configuración de los servidores(infraestructura tecnológica de producción)-15/06/2016
 
-* Demostración final---------------------------------------------------------02/06/2016
+* Instalación de la aplicación-----------------------------------------------22/06/2016
+
+* Demostración final---------------------------------------------------------28/06/2016
