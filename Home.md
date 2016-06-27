@@ -21,14 +21,14 @@
 10. -   Registro de pruebas_laboratorio
 11. -   Registro de Diagnósticos (CIE10)
 
-## Modulo 3: Atención
+## Modulo 4: Atención
 
 12. -      Registro de Antecedentes
 13. -     Registro de Atención Médica
 14. -     Registro de Atenciones por emergencias
 15. -      Registro de Tratamientos(detalle receta)
 
-## Modulo 4: Almacén
+## Modulo 5: Almacén
 
 16. -    Registro Unidad de Medida
 17. -    Registro de Productos(farmacéuticos e insumos)
