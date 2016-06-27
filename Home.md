@@ -6,26 +6,34 @@
    * Validaciónes y permisos
 2. -    Mantenimiento de Usuarios
 
-## Modulo 2:Admisión
+## Modulo 2:Complementos
 
-3. -    Registro pacientes
-4. -    Registro de Historias
-5. -    Registro de funciones_vitales 
-6. -    Registro de pruebas_laboratorio
-7. -    Registro de Diagnósticos (CIE10)
+3. -    Registro Departamento
+4. -    Registro Provincia
+5. -    Registro Distrito
+6. -    Registro Periodo
+
+## Modulo 3:Admisión
+
+7. -    Registro pacientes
+8. -    Registro de Historias
+9. -    Registro de Funciones_vitales 
+10. -    Registro de pruebas_laboratorio
+11. -    Registro de Diagnósticos (CIE10)
 
 ## Modulo 3: Atención
 
-8.-     Registro de Antecedentes
-9. -    Registro de Atención Médica
-10. -   Registro de Atenciones por emergencias
-11.-    Registro de Tratamientos
+12.-     Registro de Antecedentes
+13. -    Registro de Atención Médica
+14. -   Registro de Atenciones por emergencias
+15.-    Registro de Tratamientos(detalle receta)
 
 
 ## Modulo 4: Almacén
 
-12. -    Registro de Productos(farmacéuticos e insumos)
-13. -    Reportes
+16. -    Registro Unidad de Medida
+17. -    Registro de Productos(farmacéuticos e insumos)
+18. -    Reportes
    * Diagnósticos (pacientes)
    * Atenciones
    * pacientes(historias clínicas)
