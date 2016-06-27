@@ -3,7 +3,7 @@
 ## Modulo 1: Cuentas y Administración de Usuarios
 
 1. -    Registro de Usuarios
-   * Validaciónes y permisos
+   * Validaciones y permisos
 2. -    Mantenimiento de Usuarios
 
 ## Modulo 2:Complementos
@@ -18,13 +18,13 @@
 7. -    Registro pacientes
 8. -    Registro de Historias
 9. -    Registro de Funciones_vitales 
-10. -    Registro de pruebas_laboratorio
-11. -    Registro de Diagnósticos (CIE10)
+10. -   Registro de pruebas_laboratorio
+11. -   Registro de Diagnósticos (CIE10)
 
 ## Modulo 3: Atención
 
-12.-     Registro de Antecedentes
-13. -    Registro de Atención Médica
+12.-    Registro de Antecedentes
+13. -   Registro de Atención Médica
 14. -   Registro de Atenciones por emergencias
 15.-    Registro de Tratamientos(detalle receta)
 
